@@ -1,7 +1,7 @@
 [project]
-name = "pushpay"
+name = "palindrome"
 version = "0.1.0"
-description = "Add your description here"
+description = "A TDD exercise implementing a palindrome checker in Python"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
