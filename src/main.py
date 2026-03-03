@@ -1,1 +1,2 @@
-def is_palindrome() -> None: ...
+def is_palindrome(s: str) -> bool:
+    return False
