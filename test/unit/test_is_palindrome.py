@@ -8,7 +8,7 @@ from main import is_palindrome
     [
         ("abcba", True),
         ("abcde", False),
-        # ("Mr owl ate my metal worm", True),
+        ("Mr owl ate my metal worm", True),
         # ("Never Odd Or Even", True),
         # ("Never Even Or Odd", False),
     ],
