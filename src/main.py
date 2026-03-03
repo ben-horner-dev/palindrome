@@ -1,2 +1,3 @@
 def is_palindrome(s: str) -> bool:
-    return s == s[::-1]
+    parsed_s = "".join((char.lower() for char in s if char.isalnum()))
+    return parsed_s == parsed_s[::-1]
