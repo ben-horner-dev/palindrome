@@ -9,8 +9,8 @@ from main import is_palindrome
         ("abcba", True),
         ("abcde", False),
         ("Mr owl ate my metal worm", True),
-        # ("Never Odd Or Even", True),
-        # ("Never Even Or Odd", False),
+        ("Never Odd Or Even", True),
+        ("Never Even Or Odd", False),
     ],
 )
 def test_is_palindrome(input_str: str, expected: bool) -> None:
