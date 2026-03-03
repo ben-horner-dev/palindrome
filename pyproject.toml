@@ -1,0 +1,39 @@
+[project]
+name = "pushpay"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+
+[dependency-groups]
+dev = [
+    "gitlint>=0.19.1",
+    "mypy>=1.19.1",
+    "pre-commit>=4.5.1",
+    "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+    "ruff>=0.15.4",
+]
+
+[tool.mypy]
+mypy_path = "src"
+explicit_package_bases = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 100
+
+[tool.coverage.run]
+source = ["src"]
+branch = true
+
+[tool.pytest.ini_options]
+addopts = "--cov"
+pythonpath = ["src"]
+testpaths = ["test"]
+markers = ["integration: integration tests", "unit: unit tests"]
+
+[tool.bandit]
+skips = ["B101"]
